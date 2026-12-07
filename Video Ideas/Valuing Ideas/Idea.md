@@ -11,7 +11,8 @@ AI is starting to make the skill in making ideas less valuable. Don't get me wro
 
 ## How we can verify reasoning
 More and more, reasoning is starting to become verifiable. The current evidence is in math. Ultimately anything where we explore the conclusions of some assumptions, with those assumptions detailed in a very rigorous interconnected way, is math. If every step made is explicitly a part of the assumptions, or a rule resulting from those assumption, then you are doing math. This kind of reasoning has become verifiable thanks to system like 'Lean.' Mathematicians write their proofs in code, and then lean goes through every step they made and verifies that it is one of their assumptions. If you heard that AI solved a bunch of math proofs, with proofs so long no human has been able to read the whole thing, and wondered how on earth we were able to trust that the AI didn't hallucinate, this is how. The AI proof was written in Lean, and the code then went through and verified every step made was an explicit rule from the assumptions. 
-This could possibly extend to all spheres of knowledge, and instead of us having to trust  
+This could possibly extend to all spheres of knowledge, and instead of us only being able to trust experts, we can just trust that a small piece of code verifies the reasoning, and then trust the conclusion. While most spheres of knowledge are more difficult for formal verification, we can at least do semiformal verification, at least allowing us to track dependencies or etc. Moreover, AI is allowing for contributing to such complex tasks more and more accessible. 
+Related idea is **Stoa**. 
 
 ## Starting to know
-But with evolution of AI, and the ability to verify conclusions, we can start becoming certain. We can start actually, at least semi, *knowing* that our conclusions are accurate. We can start increasing our certainty. 
+With these two things together, anybody could help humans join their reasoning and help increase our certainty. We might finally start recognizing our uncertainty, and start attaching ideas to values. 
